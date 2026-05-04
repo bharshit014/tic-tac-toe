@@ -16,3 +16,5 @@ Open `index.html` in any web browser.
 - Win detection
 - Draw detection
 - Restart button
+
+Made by Harshit
