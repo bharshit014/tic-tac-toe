@@ -8,7 +8,7 @@ A simple tic tac toe game built with only:
 
 ## How to run
 
-Open `index.html` in any web browser.
+Open `index.html` and go live in any web browser.
 
 ## Features
 
@@ -17,4 +17,4 @@ Open `index.html` in any web browser.
 - Draw detection
 - Restart button
 
-Made by Harshit
+Made by Harshit with love
